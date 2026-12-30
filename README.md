@@ -157,7 +157,3 @@ scripts/loadtest.py   concurrent load generator
 - **Pricing in `config.yaml` is illustrative.** Copy current per-token rates from each provider before trusting cost reports.
 - Tool calling and multimodal content aren't proxied yet. Messages are text-only.
 - API keys are stored in plaintext config. Production would store hashes and load them from a secret manager.
-
-## Author
-
-Originally created by Nalam Karthik. Modified and maintained by **Kota Sandeep Kumar** (`sandeep2421-hub`).
