@@ -160,4 +160,4 @@ scripts/loadtest.py   concurrent load generator
 
 ## Author
 
-Created by **Kota Sandeep Kumar** (`sandeep2421-hub`).
+Originally created by Nalam Karthik. Modified and maintained by **Kota Sandeep Kumar** (`sandeep2421-hub`).
